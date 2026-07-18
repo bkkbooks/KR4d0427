@@ -404,6 +404,7 @@ markers:
   - {type: indent, offset: 1453, content: 　　, id: KR4d0427_krp_022-bkkind9}
   - {type: substitution, offset: 1457, original: 儆, replacement: 警, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19525}}
   - {type: punctuation, offset: 1461, content: (, id: KR4d0427_krp_022-bkkpn1}
+  - {type: voice, offset: 1461, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1462, content: /, id: KR4d0427_krp_022-bkkpn2}
   - {type: punctuation, offset: 1462, content: ), id: KR4d0427_krp_022-bkkpn3}
   - {type: 'kr:newline', offset: 1466, content: '
@@ -1100,4 +1101,4 @@ markers:
 
       ', id: KR4d0427_krp_022-bkkkrnewl233}
   back: []
-hash: sha256:fe2d4c98a9d8b817a9e0f756743755f80e0ba2c87aa3b74a996113dcb0ac97c2
+hash: sha256:cde3b8a2dc5d0e8491883ff77f9642fca1eea4a0be89875e4f7e5dde74d8a985
